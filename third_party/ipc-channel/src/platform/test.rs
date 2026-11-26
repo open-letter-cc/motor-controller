@@ -496,7 +496,7 @@ fn receiver_set_eintr() {
 
 // SPDX-SnippetBegin
 // SPDX-SnippetCopyrightText: 2026 Open Letter, Inc.
-// SPDX-License-Identifier: LicenseRef-OpenLetter-Tools
+// SPDX-License-Identifier: LicenseRef-OpenLetter-Tools-DAP
 // SPDX-SnippetComment: local regression test for the Windows receiver-set drop order
 /// Dropping a set in which one reader's read has completed but its completion has
 /// not been dequeued, while another reader's read is still outstanding.

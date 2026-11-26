@@ -10,8 +10,8 @@ licensor. Platform mechanics are referenced in the Open Letter EULA and the
 Open Letter Participant Agreement, which change by notice without changing
 this text.*
 
-**SPDX identifiers:** `LicenseRef-OpenLetter-Standard`,
-`LicenseRef-OpenLetter-Tools` and `LicenseRef-OpenLetter-Enterprise`. No
+**SPDX identifiers:** `LicenseRef-OpenLetter-Standard-DAP`,
+`LicenseRef-OpenLetter-Tools-DAP` and `LicenseRef-OpenLetter-Enterprise-DAP`. No
 listed identifier is proposed for the alpha. Each identifier's published text
 is Part 1 of this licence together with that class's Part.
 
@@ -104,7 +104,7 @@ resolved as the Open Letter EULA provides.
 
 ## Part 3. Tools class
 
-*Identifier: `LicenseRef-OpenLetter-Tools`.*
+*Identifier: `LicenseRef-OpenLetter-Tools-DAP`.*
 
 ### F1. Grant
 

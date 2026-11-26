@@ -1,5 +1,5 @@
 # Copyright 2026 Open Letter, Inc.
-# SPDX-License-Identifier: LicenseRef-OpenLetter-Tools
+# SPDX-License-Identifier: LicenseRef-OpenLetter-Tools-DAP
 
 [package]
 name = "motor-controller"
@@ -9,7 +9,7 @@ version = "0.1.0"
 # version requirement, which is the only thing publishing would need it for.
 publish = false
 edition = "2021"
-license = "LicenseRef-OpenLetter-Tools"
+license = "LicenseRef-OpenLetter-Tools-DAP"
 description = "Engine-agnostic WebView abstraction seam for embedding a Servo backend (named for Servo's own motor metaphor). Reusable wrapper that keeps engine-embedding concerns out of an embedder's application crates."
 
 [features]

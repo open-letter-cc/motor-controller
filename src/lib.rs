@@ -1,5 +1,5 @@
 // Copyright 2026 Open Letter, Inc.
-// SPDX-License-Identifier: LicenseRef-OpenLetter-Tools
+// SPDX-License-Identifier: LicenseRef-OpenLetter-Tools-DAP
 
 //! WebView abstraction seam: an embedding application talks to `WebView`,
 //! never to a rendering engine directly. Today the only implementation is

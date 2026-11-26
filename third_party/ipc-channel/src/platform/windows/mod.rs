@@ -1533,7 +1533,7 @@ impl Drop for OsIpcReceiverSet {
         // but the implementation there doesn't work for receivers in a set...
         // SPDX-SnippetBegin
         // SPDX-SnippetCopyrightText: 2026 Open Letter, Inc.
-        // SPDX-License-Identifier: LicenseRef-OpenLetter-Tools
+        // SPDX-License-Identifier: LicenseRef-OpenLetter-Tools-DAP
         // SPDX-SnippetComment: local change to `OsIpcReceiverSet::drop`: one completion is dequeued per reader before any reader is released
         //
         // Every reader in the set has a read in flight from our point of view, and

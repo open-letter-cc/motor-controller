@@ -1,5 +1,5 @@
 <!-- Copyright 2026 Open Letter, Inc. -->
-<!-- SPDX-License-Identifier: LicenseRef-OpenLetter-Tools -->
+<!-- SPDX-License-Identifier: LicenseRef-OpenLetter-Tools-DAP -->
 
 # motor-controller
 
@@ -115,7 +115,7 @@ cargo test  -p motor-controller    # unit tests for the privilege gate
 ## License
 
 Copyright 2026 Open Letter, Inc.. Licensed under the Open Letter License,
-Tools class, SPDX identifier `LicenseRef-OpenLetter-Tools`. The licence text is
-`LicenseRef-OpenLetter-Tools.txt` in the `LICENSES/` directory at the root of the
+Tools class, SPDX identifier `LicenseRef-OpenLetter-Tools-DAP`. The licence text is
+`LicenseRef-OpenLetter-Tools-DAP.txt` in the `LICENSES/` directory at the root of the
 repository this crate is in. It is not an open-source licence; it says which use is
 free and which is paid.

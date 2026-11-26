@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Copyright 2026 Open Letter, Inc.
-# SPDX-License-Identifier: LicenseRef-OpenLetter-Tools
+# SPDX-License-Identifier: LicenseRef-OpenLetter-Tools-DAP
 #
 # Licence boundary check for this module. Fails if any file in the tree
 # carries MPL text, or if a source file lacks this module's own licence
@@ -36,8 +36,8 @@ while IFS= read -r f; do
   case "$f" in
     ./LICENSES/*|./Cargo.lock|./.gitignore) continue ;;
     *.rs|*.toml|*.md|*.sh|*.yml|*.yaml|*.c|*.h)
-      if ! grep -q 'SPDX-License-Identifier: LicenseRef-OpenLetter-Tools' "$f"; then
-        echo "::error::$f lacks the LicenseRef-OpenLetter-Tools header"
+      if ! grep -q 'SPDX-License-Identifier: LicenseRef-OpenLetter-Tools-DAP' "$f"; then
+        echo "::error::$f lacks the LicenseRef-OpenLetter-Tools-DAP header"
         status=1
       fi ;;
   esac

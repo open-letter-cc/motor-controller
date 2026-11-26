@@ -13,7 +13,10 @@ this text.*
 **SPDX identifiers:** `LicenseRef-OpenLetter-Standard-DAP`,
 `LicenseRef-OpenLetter-Tools-DAP` and `LicenseRef-OpenLetter-Enterprise-DAP`. No
 listed identifier is proposed for the alpha. Each identifier's published text
-is Part 1 of this licence together with that class's Part.
+is Part 1 of this licence together with that class's Part, at
+https://openletter.cc/legal/license/LicenseRef-OpenLetter-Standard-DAP.txt,
+https://openletter.cc/legal/license/LicenseRef-OpenLetter-Tools-DAP.txt and
+https://openletter.cc/legal/license/LicenseRef-OpenLetter-Enterprise-DAP.txt.
 
 ---
 

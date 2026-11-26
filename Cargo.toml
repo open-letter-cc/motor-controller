@@ -70,6 +70,13 @@ servo = { path = "../../components/servo", optional = true, default-features = f
 # ipc-channel 0.23.0 vendored under third_party/, MIT/Apache with upstream notices
 # kept, plus one Windows change named by a notice line in the two touched files.
 ipc-channel = { path = "third_party/ipc-channel" }
+# The engine's workspace also patches surfman (see the root Cargo.toml: its
+# hardware choice no longer lands on a software adapter). This workspace
+# resolves on its own, so without the same entry the `servo-backend` build
+# would link the crate as published, and render in software on a machine whose
+# only graphics hardware is Intel's. The copy lives in the engine's tree, under
+# the terms its own LICENSE files state; nothing of it is carried here.
+surfman = { path = "../../third_party/surfman" }
 
 # This package plus the vendored crate form one workspace, so the crate's own
 # tests, the Windows teardown regression test among them, run from here:

@@ -61,7 +61,7 @@ servo-backend = ["dep:servo"]
 #
 # `baked-in-resources`: what the payload is built with; kept in step so the
 # seam and the capi crates resolve one libservo feature set.
-servo = { path = "../../components/servo", optional = true, default-features = false, features = ["js_jit", "baked-in-resources", "bundled_freetype"] }
+servo = { path = "../../components/servo", optional = true, default-features = false, features = ["aws-lc-rs", "js_jit", "baked-in-resources", "bundled_freetype", "harfrust"] }
 
 # The engine's own workspace patches ipc-channel with a Windows teardown fix
 # (see the root Cargo.toml). This workspace resolves on its own, so it needs the

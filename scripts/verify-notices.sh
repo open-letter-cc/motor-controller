@@ -4,7 +4,7 @@
 #
 # Licence boundary check for this module. Fails if any file in the tree
 # carries MPL text, or if a source file lacks this module's own licence
-# header. Run from anywhere: it checks the directory it lives in.
+# header. Run from anywhere: it checks the repository root, one level up.
 #
 # Third-party code vendored under its own licence (an ipc-channel copy, say)
 # lives under a directory listed in THIRD_PARTY below; those files keep their
@@ -12,7 +12,7 @@
 # carry MPL text, because nothing MPL-licensed is ever vendored here.
 set -euo pipefail
 
-dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+dir="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$dir"
 
 THIRD_PARTY=("third_party")
@@ -27,7 +27,7 @@ is_third_party() {
 
 while IFS= read -r f; do
   # This script names the pattern it looks for; skip itself.
-  [ "$f" = "./check-licence.sh" ] && continue
+  [ "$f" = "./scripts/verify-notices.sh" ] && continue
   if grep -qiE 'mozilla public license|MPL-2\.0|mozilla\.org/MPL' "$f"; then
     echo "::error::MPL text in $f; nothing MPL-licensed belongs in this module"
     status=1
